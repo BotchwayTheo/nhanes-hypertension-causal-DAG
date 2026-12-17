@@ -45,10 +45,12 @@ Even if you have never written Python code before—such as a 12th-grade student
 
 ### Step 1: Open Google Colab
 1. Go to [https://colab.research.google.com](https://colab.research.google.com) and sign in with any Google account.
-2. Click **File $ightarrow$ Upload notebook** and select **`nhanes_4tier_gold_standard-v3.ipynb`** from this repository.
+2. Click **File $
+ightarrow$ Upload notebook** and select **`nhanes_4tier_gold_standard-v3.ipynb`** from this repository https://github.com/BotchwayTheo/nhanes-hypertension-causal-DAG.
 
 ### Step 2: Run the Code Cells in Order (Layers 1 through 6)
-Click the **Play button (`▶`)** on the left side of each code cell from top to bottom (or click **Runtime $ightarrow$ Run all**):
+Click the **Play button (`▶`)** on the left side of each code cell from top to bottom (or click **Runtime $
+ightarrow$ Run all**):
 
 * **Layer 1 (Data Ingestion):** Automatically connects to the official CDC NHANES 2021–2023 server and downloads 5 federal data files (`DEMO_L.xpt`, `BPQ_L.xpt`, `BPXO_L.xpt`, `BMX_L.xpt`, `HIQ_L.xpt`).
   * *Offline Fallback Tip:* If your school or office firewall blocks direct downloads from `wwwn.cdc.gov`, visit the [CDC NHANES 2021–2023 Data Files page](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?Cycle=2021-2023), download those 5 `.xpt` files to your computer, and drag-and-drop them into the **Files** folder icon on the left sidebar of Google Colab. Layer 1 will automatically detect `[CACHE]` and load them!
@@ -95,7 +97,8 @@ When you run all 6 layers of **`nhanes_4tier_gold_standard-v3.ipynb`**, verify t
   * `Effective Sample Size (n_eff):   1345.5`
   * `FINAL VERDICT:                   PASS - PUBLISHABLE`
 * **Layer 6 Output (STROBE & Table 1):**
-  * `Step 1 (DEMO_L, WTMEC2YR > 0): n = 11,933` $ightarrow$ `Step 5 (Complete-case pit_reg): n = 1,908` (`Low Income: n = 457 [20.9%]`, `Higher Income: n = 1,451 [79.1%]`)
+  * `Step 1 (DEMO_L, WTMEC2YR > 0): n = 11,933` $
+ightarrow$ `Step 5 (Complete-case pit_reg): n = 1,908` (`Low Income: n = 457 [20.9%]`, `Higher Income: n = 1,451 [79.1%]`)
 
 ---
 
